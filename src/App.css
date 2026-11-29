@@ -228,7 +228,7 @@
 }
 
 .recipe-form input {
-  width: 100%;
+  box-sizing: border-box;
   padding: 12px 14px;
   border: 1px solid #cbd2c9;
   border-radius: 10px;
